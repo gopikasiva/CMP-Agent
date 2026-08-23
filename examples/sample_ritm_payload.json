@@ -1,0 +1,45 @@
+{
+  "ritm_number": "RITM2026087481F",
+  "created_at": "2026-08-23T15:30:00Z",
+  "requester": {
+    "name": "Priya Nair",
+    "email": "priya.nair@example.com",
+    "associate_id": "COG-849201",
+    "manager_name": "Arun Mehta",
+    "tagged_projects": [
+      "PRJ-100420",
+      "PRJ-100788",
+      "PRJ-101344"
+    ]
+  },
+  "project_context": {
+    "project_id": "PRJ-100788",
+    "pm_name": "Arun Mehta",
+    "pm_email": "arun.mehta@example.com",
+    "director_name": "S. Rao",
+    "director_email": "s.rao@example.com",
+    "business_unit": "Insurance"
+  },
+  "request_type": "Subscription",
+  "environment_spec": {
+    "env_name": "insdev01",
+    "purpose": "Insurance claims automated triage development & testing",
+    "budget_usd": 5000.0,
+    "scope": "Internal Use",
+    "csp": "GCP",
+    "regulated_data": false,
+    "regulated_data_type": "None",
+    "data_classification": "Confidential",
+    "exposure_inbound": false,
+    "env_type": "Non-Production",
+    "home_region": "us-central1",
+    "vpn_required": false,
+    "uses_genai": false,
+    "terms_accepted": true,
+    "terms_timestamp": "2026-08-23T15:30:00Z"
+  },
+  "approval_path": "AUTO",
+  "approval_guidance": "After PM & Director approval, L1 & L2 are auto-approved via the Procurement Cart - no manual approval needed.",
+  "status": "Submitted - Pending Approvals",
+  "sys_id": "sys_984210aefc882190"
+}

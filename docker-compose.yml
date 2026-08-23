@@ -1,0 +1,18 @@
+version: "3.8"
+
+services:
+  cloud-boost-agent:
+    build: .
+    container_name: cognizant-cloud-boost-agent
+    ports:
+      - "8000:8000"
+    environment:
+      - GCP_PROJECT_ID=${GCP_PROJECT_ID:-your-gcp-project-id}
+      - GCP_LOCATION=${GCP_LOCATION:-us-central1}
+      - ORCHESTRATOR_MODEL=${ORCHESTRATOR_MODEL:-gemini-3.1-pro-preview}
+      - FAST_MODEL=${FAST_MODEL:-gemini-3.6-flash}
+      - HOST=0.0.0.0
+      - PORT=8000
+    volumes:
+      - .:/app
+    restart: unless-stopped
